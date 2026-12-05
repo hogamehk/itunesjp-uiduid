@@ -57,3 +57,15 @@
   .sm\:py-20{padding-block:calc(var(--spacing)*20)}
   :where(.sm\:space-y-12>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing)*12)*var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing)*12)*calc(1 - var(--tw-space-y-reverse)))}
 }
+
+
+/* Footer must not rely on Tailwind color classes; match the top hero blue. */
+footer.site-footer{
+  background-color:#0071E3;
+  background-image:radial-gradient(60% 80% at 85% 0,#ffffff47,#0000 60%),radial-gradient(55% 75% at 0 100%,#2997FF59,#0000 60%),linear-gradient(135deg,#2997FF,#0071E3 45%,#0066CC);
+  color:#fff;
+}
+footer.site-footer a{color:rgba(255,255,255,.85)}
+footer.site-footer a:hover{color:#fff}
+footer.site-footer .site-footer-copy,
+footer.site-footer .site-footer-copy p{color:rgba(255,255,255,.75)}
