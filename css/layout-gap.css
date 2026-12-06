@@ -5,9 +5,64 @@
 .-left-1\.5{left:calc(var(--spacing)*-1.5)}
 .mt-0\.5{margin-top:calc(var(--spacing)*.5)}
 .text-\[11px\]{font-size:11px;line-height:1}
-.site-brand-shop{display:none}
+/* Header: UidUid wordmark + 100%正品購入 iTunes Gift Card (fits h-14) */
+a.site-brand{
+  display:flex;
+  min-width:0;
+  align-items:center;
+  gap:0.5rem;
+  flex:1 1 auto;
+  margin-right:0.5rem;
+  overflow:hidden;
+}
+.site-brand-logo{
+  display:block;
+  height:32px;
+  width:auto;
+  max-height:32px;
+  flex-shrink:0;
+  object-fit:contain;
+}
+.site-brand-text{
+  display:flex;
+  min-width:0;
+  flex-direction:column;
+  justify-content:center;
+  gap:0.05rem;
+  line-height:1.15;
+}
+.site-brand-name,
+.site-brand-product{
+  display:block;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  font-size:0.8125rem;
+  font-weight:700;
+  color:#18181b;
+}
 @media (min-width:640px){
-  .site-brand-shop{display:inline}
+  .site-brand-text{
+    flex-direction:row;
+    align-items:baseline;
+    gap:0.4rem;
+  }
+  .site-brand-name,
+  .site-brand-product{
+    font-size:1.125rem;
+    overflow:visible;
+    text-overflow:clip;
+  }
+}
+@media (max-width:379px){
+  .site-brand-logo{
+    height:26px;
+    max-height:26px;
+  }
+  .site-brand-name,
+  .site-brand-product{
+    font-size:0.75rem;
+  }
 }
 
 /* Product card faces: distinct gradients, no official artwork */
