@@ -5,7 +5,7 @@
 .-left-1\.5{left:calc(var(--spacing)*-1.5)}
 .mt-0\.5{margin-top:calc(var(--spacing)*.5)}
 .text-\[11px\]{font-size:11px;line-height:1}
-/* Header: UidUid wordmark + 100%正品購入 iTunes Gift Card (fits h-14) */
+/* Header: UidUid SVG wordmark, sized like dlpay (32px logo in h-14 bar) */
 a.site-brand{
   display:flex;
   min-width:0;
@@ -52,16 +52,6 @@ a.site-brand{
     font-size:1.125rem;
     overflow:visible;
     text-overflow:clip;
-  }
-}
-@media (max-width:379px){
-  .site-brand-logo{
-    height:26px;
-    max-height:26px;
-  }
-  .site-brand-name,
-  .site-brand-product{
-    font-size:0.75rem;
   }
 }
 
